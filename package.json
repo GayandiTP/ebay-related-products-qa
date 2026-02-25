@@ -1,0 +1,13 @@
+{
+  "name": "ebay-related-products-qa",
+  "version": "1.0.0",
+  "description": "QA Skills Assessment - eBay Related Best Sellers",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.42.1"
+  }
+}
