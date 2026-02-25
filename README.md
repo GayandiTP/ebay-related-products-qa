@@ -21,6 +21,3 @@ npm test
 
 ## Reports
 npm run report
-
-## Manual Testing Documents
-Located inside /manual folder
